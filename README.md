@@ -87,6 +87,28 @@ I'm a passionate developer who enjoys turning ideas into clean, powerful, and vi
 
 ---
 
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**CSV Data Cleaner & Analytics Studio**](https://github.com/JISHU-GHOSH/csv-data-cleaner-analytics) | Automated CSV inspection, cleaning, statistical analysis & visualization — [live demo](https://csv-data-cleaner-analytics.vercel.app) | Python |
+| [**FixMyCampus**](https://github.com/JISHU-GHOSH/FixMyCampus) | Smart campus maintenance system — students report issues, admins track & dispatch technicians | Python, FastAPI |
+| [**CareerOS**](https://github.com/JISHU-GHOSH/careeros) | Career mapping, skill-gap diagnostics & progression engine | FastAPI, Next.js |
+| [**Xubhodaya — Memory Companion**](https://github.com/JISHU-GHOSH/xubhodaya) | AI dementia cognitive care platform built for Smart India Hackathon | JavaScript, AI |
+| [**PromptForge AI**](https://github.com/JISHU-GHOSH/prompt-generator) | Chrome extension that compiles professional coding prompts & technical specs | React, TypeScript |
+| [**My Portfolio**](https://github.com/JISHU-GHOSH/my-portfolio) | Interactive portfolio with 60 FPS cursor-tracking character animation | React, Vite |
+
+## 💼 Client Work
+
+Interactive portfolios I've designed and built for clients:
+
+- [**Mahi**](https://github.com/JISHU-GHOSH/portfolio_mahi) — Founder & Venture Strategist, luxury executive portfolio (React + Vite)
+- [**Riya**](https://github.com/JISHU-GHOSH/riya-portfolio) — Visual Artist & Creative Director
+- [**Khushi**](https://github.com/JISHU-GHOSH/khushi-portfolio) — Software Engineer & Creative Developer
+
+
+---
+
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -145,20 +167,8 @@ I'm a passionate developer who enjoys turning ideas into clean, powerful, and vi
   <img src="https://img.shields.io/badge/LinkedIn-jishu--ghosh--6b9270336-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
-<a href="https://x.com/JISHU-GHOSH">
-  <img src="https://img.shields.io/badge/X-JISHU--GHOSH-7B2CBF?style=for-the-badge&logo=x&logoColor=white" alt="X">
-</a>
-
-<a href="https://instagram.com/JISHU-GHOSH">
-  <img src="https://img.shields.io/badge/Instagram-JISHU--GHOSH-C77DFF?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</a>
-
-<a href="https://www.tiktok.com/@JISHU-GHOSH">
-  <img src="https://img.shields.io/badge/TikTok-JISHU--GHOSH-9D4EDD?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
-</a>
-
-<a href="https://youtube.com/@JISHU-GHOSH">
-  <img src="https://img.shields.io/badge/YouTube-JISHU--GHOSH-E056FD?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+<a href="https://instagram.com/romeo_jishu">
+  <img src="https://img.shields.io/badge/Instagram-romeo__jishu-C77DFF?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
 </a>
 
 <a href="mailto:jishughosh698@gmail.com">
