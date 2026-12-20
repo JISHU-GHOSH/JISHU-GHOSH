@@ -6,7 +6,7 @@
 # Hey there, I'm Jishu ⚡
 
 <a href="https://github.com/JISHU-GHOSH">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Open+Source+Enthusiast;Creative+Problem+Solver;Pushing+Limits+%26+Building+The+Future+%E2%9A%A1" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer+%E2%9A%A1;I+Build+Web+Apps+People+Actually+Use;AI+%2B+Web+%2B+60FPS+Interfaces;Open+to+Freelance+%26+Internships" alt="Typing SVG">
 </a>
 
 <br>
@@ -89,22 +89,41 @@ I'm a passionate developer who enjoys turning ideas into clean, powerful, and vi
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**CSV Data Cleaner & Analytics Studio**](https://github.com/JISHU-GHOSH/csv-data-cleaner-analytics) | Automated CSV inspection, cleaning, statistical analysis & visualization — [live demo](https://csv-data-cleaner-analytics.vercel.app) | Python |
-| [**FixMyCampus**](https://github.com/JISHU-GHOSH/FixMyCampus) | Smart campus maintenance system — students report issues, admins track & dispatch technicians | Python, FastAPI |
-| [**CareerOS**](https://github.com/JISHU-GHOSH/careeros) | Career mapping, skill-gap diagnostics & progression engine | FastAPI, Next.js |
-| [**Xubhodaya — Memory Companion**](https://github.com/JISHU-GHOSH/xubhodaya) | AI dementia cognitive care platform built for Smart India Hackathon | JavaScript, AI |
-| [**PromptForge AI**](https://github.com/JISHU-GHOSH/prompt-generator) | Chrome extension that compiles professional coding prompts & technical specs | React, TypeScript |
-| [**My Portfolio**](https://github.com/JISHU-GHOSH/my-portfolio) | Interactive portfolio with 60 FPS cursor-tracking character animation | React, Vite |
+<p align="center">
+<a href="https://github.com/JISHU-GHOSH/csv-data-cleaner-analytics"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=csv-data-cleaner-analytics&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="csv-data-cleaner-analytics"></a>
+<a href="https://github.com/JISHU-GHOSH/FixMyCampus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=FixMyCampus&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="FixMyCampus"></a>
+</p>
+<p align="center">
+<a href="https://github.com/JISHU-GHOSH/careeros"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=careeros&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="careeros"></a>
+<a href="https://github.com/JISHU-GHOSH/xubhodaya"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=xubhodaya&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="xubhodaya"></a>
+</p>
+<p align="center">
+<a href="https://github.com/JISHU-GHOSH/prompt-generator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=prompt-generator&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="prompt-generator"></a>
+<a href="https://github.com/JISHU-GHOSH/my-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=my-portfolio&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="my-portfolio"></a>
+</p>
+
+> 🌐 **Live:** [CSV Data Cleaner & Analytics Studio](https://csv-data-cleaner-analytics.vercel.app) — automated data inspection, cleaning, stats & visualization, deployed and running.
 
 ## 💼 Client Work
 
-Interactive portfolios I've designed and built for clients:
+Portfolios I've designed and built for clients — interactive, animated, 60 FPS cursor-tracking interfaces:
 
-- [**Mahi**](https://github.com/JISHU-GHOSH/portfolio_mahi) — Founder & Venture Strategist, luxury executive portfolio (React + Vite)
-- [**Riya**](https://github.com/JISHU-GHOSH/riya-portfolio) — Visual Artist & Creative Director
-- [**Khushi**](https://github.com/JISHU-GHOSH/khushi-portfolio) — Software Engineer & Creative Developer
+<p align="center">
+<a href="https://github.com/JISHU-GHOSH/portfolio_mahi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=portfolio_mahi&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="portfolio_mahi"></a>
+<a href="https://github.com/JISHU-GHOSH/riya-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=riya-portfolio&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="riya-portfolio"></a>
+</p>
+<p align="center">
+<a href="https://github.com/JISHU-GHOSH/khushi-portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=JISHU-GHOSH&repo=khushi-portfolio&hide_border=true&bg_color=0d0b14&title_color=C77DFF&icon_color=9D4EDD&text_color=B8B8D0" alt="khushi-portfolio"></a>
+</p>
+
+## ⚡ What I Build
+
+- 🌐 **Full-stack web apps** — React / Next.js frontends, FastAPI & Node backends
+- 🤖 **AI-powered tools** — prompt engineering, Groq/LLM integrations, data analytics
+- 🎨 **Interactive portfolios** — canvas animation, cursor-tracking, buttery 60 FPS UI
+- 🏆 **Hackathon builds** — Smart India Hackathon (Xubhodaya, AI dementia care)
+
+📩 **Open to freelance projects & internships** — [jishughosh698@gmail.com](mailto:jishughosh698@gmail.com)
 
 
 ---
