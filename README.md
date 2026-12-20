@@ -137,18 +137,6 @@ Interactive portfolios I've designed and built for clients:
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-
-<a href="https://github.com/JISHU-GHOSH">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JISHU-GHOSH&bg_color=00000000&color=9D4EDD&line=C77DFF&point=E056FD&area=true&area_color=7B2CBF&hide_border=true&custom_title=JISHU'S%20CONTRIBUTION%20GRAPH" width="95%" alt="Contribution Activity Graph">
-</a>
-
-</p>
-
----
-
 ## 🐍 Contribution Snake
 
 <p align="center">
